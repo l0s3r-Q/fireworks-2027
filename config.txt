@@ -1,0 +1,29 @@
+﻿# 星火2027 • 青春跨年烟花夜  配置文件
+# 修改后保存并重新运行程序即可生效。
+# 所有相对路径均以本文件所在目录为基准（BASE_DIR 路径模板），移动到其他文件夹后仍然有效。
+# ------------------------------------------------------------
+
+# 作品标题（同时作为窗口标题和主界面大标题）
+title = 星火2027 • 青春跨年烟花夜
+# 主题标语 / 副标题
+subtitle = 以星火为约，赴 2027 的山海
+
+# 窗口尺寸
+window_width = 1280
+window_height = 800
+
+# 背景图片（相对路径）
+background = assets/images/night_sky_2027.png
+# 背景音乐（相对路径，支持 mp3 / ogg / wav）
+music = assets/music/starfire_2027.mp3
+# 背景音乐音量（0.0 ~ 1.0）
+volume = 0.55
+
+# 中文字体（相对路径）
+title_font = assets/fonts/MaShanZheng-Regular.ttf
+body_font = assets/fonts/ZCOOLXiaoWei-Regular.ttf
+
+# 祝福语自动更换间隔（秒）
+blessing_interval = 4.0
+# 烟花动画速度倍率（1.0 为正常速度）
+firework_speed = 1.0
