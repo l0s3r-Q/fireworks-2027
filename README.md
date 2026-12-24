@@ -52,8 +52,10 @@ python main.py
 **可执行文件**
 
 下载 [Releases](https://github.com/l0s3r-Q/fireworks-2027/releases/latest) 中的
-`202404020524_陈宇健_烟花项目.zip`，解压后双击 `fireworks/Fireworks.exe` 即可运行
+`202404020524_ChenYujian_Fireworks_project.zip`（课程提交完整压缩包，解压后目录为
+`202404020524_陈宇健_烟花项目/`），双击其中 `fireworks/Fireworks.exe` 即可运行
 （无需安装 Python；`config.txt`、`blessings.txt`、`assets/` 需与 exe 保持同目录）。
+本地提交压缩包也按要求命名为 `202404020524_陈宇健_烟花项目.zip`。
 
 ## 项目结构
 
@@ -100,8 +102,8 @@ xcopy /E /I assets dist\Fireworks\assets
 ## 运行视频
 
 [Releases](https://github.com/l0s3r-Q/fireworks-2027/releases/latest) 中附带约 60 秒运行视频
-（1600×1036，含系统声音），依次展示：主界面与窗口标题 → 祝福语读取数量 → 空格进入烟花秀 →
-多朵烟花与个性化效果 → 中文祝福语自动更换 → M/R/S 交互 → Esc 正常退出。
+`202404020524_ChenYujian_Fireworks_demo.mp4`（1600×1036，含系统声音），依次展示：主界面与窗口标题 →
+祝福语读取数量 → 空格进入烟花秀 → 多朵烟花与个性化效果 → 中文祝福语自动更换 → M/R/S 交互 → Esc 正常退出。
 
 ## 素材与许可
 
